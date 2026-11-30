@@ -51,6 +51,10 @@ componentRetriever.keys().map((name: string) => {
     }
 })
 
+/**
+ * Registers all available web components.
+ * @returns An array of (undefined) results, one for each registered component.
+ */
 export const register = () =>
     Object.values(components).map(
         (component: WebComponentAPI<typeof ReactWeb>) => {

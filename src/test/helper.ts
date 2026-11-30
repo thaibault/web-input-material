@@ -78,7 +78,9 @@ export const mount = async <Type extends typeof ReactWeb>(
 
     return domNode
 }
-/// Removes all elements connected via "mount".
+/**
+ * Removes all elements connected via "mount".
+ */
 export const unmountAll = (): void => {
     for (const domNode of mountedNodes.splice(0))
         domNode.remove()
