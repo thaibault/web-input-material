@@ -12442,9 +12442,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"web-component-wrapper@npm:^0.0.627":
-  version: 0.0.627
-  resolution: "web-component-wrapper@npm:0.0.627"
+"web-component-wrapper@npm:^0.0.628":
+  version: 0.0.628
+  resolution: "web-component-wrapper@npm:0.0.628"
   peerDependencies:
     "@types/react": "*"
     "@types/react-dom": "*"
@@ -12461,7 +12461,7 @@ __metadata:
       optional: true
     react-dom:
       optional: true
-  checksum: 10c0/5a3900070b57e0905dfedde49213445f1dc30873afc9e7852936a4059a219d561f7c7866793fb9da7fef662c3b63bb05ea50599f0305141844963584e247d906
+  checksum: 10c0/1c0e31cb4b6020557578f533604d30fe177690d6cda5157e81f159279c3fc7c1e4efe9200895a86b390fbc277b29271c3a35995cfb9e71f31cad0b67034af8de
   languageName: node
   linkType: hard
 
@@ -12550,7 +12550,7 @@ __metadata:
     style-loader: "npm:^4.0.0"
     tslib: "npm:^2.9.1"
     typescript-eslint: "npm:^8.75.0"
-    web-component-wrapper: "npm:^0.0.627"
+    web-component-wrapper: "npm:^0.0.628"
     web-documentation: "npm:^2.0.1"
     weboptimizer: "npm:^4.0.134"
     webpack-dev-server: "npm:^6.2.1"
