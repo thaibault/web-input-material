@@ -199,7 +199,7 @@
     "@typescript-eslint/parser": "^8.75.0",
     "@webcomponents/webcomponentsjs": "^2.8.1",
     "blob-util": "^2.0.2",
-    "clientnode": "^4.0.1539",
+    "clientnode": "^4.0.1540",
     "core-js": "^3.51.0",
     "eslint": "^10.16.0",
     "eslint-config-google": "^0.14.0",
@@ -216,7 +216,7 @@
     "react-generic-animate": "^0.0.146",
     "react-generic-dummy": "^0.0.145",
     "react-generic-tools": "^0.1.2",
-    "react-input-material": "^0.0.864",
+    "react-input-material": "^0.0.865",
     "react-transition-group": "^4.4.5",
     "react-useanimations": "^3.1.1",
     "spark-md5": "^3.0.2",
@@ -225,7 +225,7 @@
     "typescript-eslint": "^8.75.0",
     "web-component-wrapper": "^0.0.628",
     "web-documentation": "^2.0.1",
-    "weboptimizer": "^4.0.134",
+    "weboptimizer": "^4.0.135",
     "webpack-dev-server": "^6.2.1"
   },
   "peerDependencies": {
